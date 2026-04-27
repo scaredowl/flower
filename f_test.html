@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>花語寄情</title>
+    <style>
+        :root {
+            --bg-color: #fdf7f8;        /* 背景底色 */
+            --card-bg: #ffffff;        /* 卡片顏色 */
+            --primary-accent: #d4a373;  /* 標題與裝飾色 */
+            --text-main: #5d5d5d;      /* 內文顏色 */
+            --text-title: #4a4a4a;     /* 標題顏色 */
+            --flower-color: #f28482;   /* 圖示顏色 */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+            color: var(--text-main);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            background: var(--card-bg);
+            width: 100%;
+            max-width: 350px; /* 針對手機螢幕寬度優化 */
+            padding: 50px 30px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            position: relative;
+            border: 1px solid #f0e4e4;
+        }
+
+        /* 裝飾花卉圖案 (SVG) */
+        .flower-icon {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 25px;
+            fill: var(--flower-color);
+            opacity: 0.9;
+        }
+
+        .flower-label {
+            font-size: 0.85rem;
+            letter-spacing: 4px;
+            color: var(--primary-accent);
+            margin-bottom: 8px;
+            font-weight: 300;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            color: var(--text-title);
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .meaning-box {
+            margin: 20px 0;
+            padding: 15px;
+            background: #fafafa;
+            border-left: 3px solid var(--flower-color);
+            border-radius: 4px;
+            font-size: 1.1rem;
+            color: #6b705c;
+            font-style: italic;
+        }
+
+        .message {
+            font-size: 1rem;
+            color: var(--text-main);
+            margin-top: 25px;
+            white-space: pre-line; /* 保留換行 */
+            text-align: left;
+        }
+
+        .footer {
+            margin-top: 45px;
+            font-size: 0.85rem;
+            color: #bcaaa4;
+            letter-spacing: 1px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        /* 出現時的淡入動畫 */
+        .container {
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <svg class="flower-icon" viewBox="0 0 24 24">
+            <path d="M12,22C12,22 13,18 15,15C17,12 21,12 21,12C21,12 17,11 15,8C13,5 12,1 12,1C12,1 11,5 9,8C7,11 3,12 3,12C3,12 7,12 9,15C11,18 12,22 12,22Z" />
+        </svg>
+
+        <div class="flower-label">Floral Language</div>
+        
+        <h1>向日葵</h1>
+        
+        <div class="meaning-box">
+            「沉默的愛，不變的守護」
+        </div>
+
+        <div class="message">
+            就像向日葵始終追隨著陽光，
+            我也會一直支持著妳。
+
+            願妳的笑容永遠如陽光般燦爛。
+        </div>
+
+        <div class="footer">
+            — 給最親愛的妳 —
+        </div>
+    </div>
+
+</body>
+</html>
